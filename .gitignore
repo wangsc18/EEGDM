@@ -1,0 +1,38 @@
+# Checkpoints and large model weights (hosted on Hugging Face, not GitHub)
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Experiment outputs
+results/
+output/
+logs/
+*.log
+tsne_*/
+*_results/
+
+# Data (download separately)
+*.pkl
+*.edf
+*.mdb
+*.lmdb
+data/
+dataset/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
