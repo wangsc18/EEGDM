@@ -86,13 +86,6 @@ python finetune/finetune_cldrive.py --ckpt <path>/eegdm_pca_aug.pt
 python finetune/run_dmer_finetuning.py --ckpt <path>/eegdm_pca_aug.pt
 ```
 
-## Linear Probing
-
-```bash
-python linear_probing/linear_probing_tuev.py --ckpt <path>/eegdm_pca_aug.pt --head_type linear
-python linear_probing/linear_probing_seedvii.py --ckpt <path>/eegdm_pca_aug.pt   # frozen encoder
-```
-
 ## Synthetic Data Generation
 
 ```bash
@@ -134,16 +127,6 @@ python finetune/finetune_EEGPT_SHUMI.py
 Note: baseline checkpoints (LaBraM, CBraMod, EEGPT) are obtained from their respective official
 repositories.
 
-## Citation
-
-```bibtex
-@article{wang2025eegdm,
-  title={EEGDM: Learning EEG Representation with Latent Diffusion Model},
-  author={Wang, Shaocong and Liu, Tong and Li, Yihan and others},
-  journal={IEEE Transactions on Biomedical Engineering},
-  year={2025}
-}
-```
 
 ## License
 
