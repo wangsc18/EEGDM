@@ -1,4 +1,4 @@
-# EEGDM: Learning EEG Representation with Latent Diffusion Model
+# EEGDM: Learning EEG Representation with Latent Diffusion Model (IEEE Transactions on Biomedical Engineering. DOI: 10.1109/TBME.2026.3740193)
 
 Official code for **EEGDM**, a self-supervised EEG foundation model that learns representations by
 leveraging diffusion-based EEG generation as a self-supervised objective. EEGDM combines a
